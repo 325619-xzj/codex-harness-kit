@@ -1,0 +1,1 @@
+公开样例。在当前任务目录用原生工具创建 leap.mjs，导出 isLeapYear(year)，非法输入返回 false。创建 leap.test.mjs，用 node:test 覆盖 1900、2000、2100、2024 和非法输入。运行 node --test leap.test.mjs，发现错误后修改并复测。只保留两个源文件。禁止联网、安装依赖或访问其他目录。最终报告仅列真实文件名及实测结果，code 为空数组。

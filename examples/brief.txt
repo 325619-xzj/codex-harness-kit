@@ -1,0 +1,1 @@
+公开编程示例。请用 JavaScript ES 模块导出 isLeapYear(year)，非法输入返回 false，使用公历闰年规则。另提供 node:test 单测，覆盖 1900、2000、2100 年与无效输入。请在 files 依次列出 leap.mjs 与 leap.test.mjs，code 按同一顺序给出完整源码。
